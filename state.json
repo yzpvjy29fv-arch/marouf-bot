@@ -42,5 +42,7 @@
   "Explore Food Items"
  ],
  "log": [],
- "failures": []
+ "failures": [
+  "2026-12-14 00:28:01.282477 instagram: Redirected to login page. Use --login or --load-cookies."
+ ]
 }
