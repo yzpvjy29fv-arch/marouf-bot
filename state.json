@@ -13,36 +13,6 @@
   "Loader",
   "Please wait while your request is being verified..."
  ],
- "log": [
-  {
-   "t": "2026-12-15 00:29:34.226650",
-   "src": "careers",
-   "job": true,
-   "text": "الوظائف في بن معروف | انضم إلى فريقنا\nSkip to navigation\nSkip to main content\nوظيفتك تبدأ هنا\nاكتشف الفرص للنمو والابتكار والتفوق في بن معروف\nقدّم الآن\nاتخذ الخطوة الأولى نحو مسيرة مهنية مثيرة في معرو",
-   "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
-  },
-  {
-   "t": "2026-12-15 22:01:14.501476",
-   "src": "careers",
-   "job": true,
-   "text": "One moment, please...\nLoader\nPlease wait while your request is being verified...",
-   "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
-  }
- ],
- "failures": [
-  "2026-12-15 00:29:36.915265 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 01:44:47.498769 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 02:57:42.708624 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 04:11:17.032569 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 06:06:15.525857 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 08:07:28.099081 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 10:07:22.859457 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 12:31:20.493411 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 14:24:56.873938 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 15:57:01.414160 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 17:42:56.327419 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 19:24:09.495871 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 20:52:40.355905 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-15 22:01:19.549133 instagram: Redirected to login page. Use --login or --load-cookies."
- ]
+ "log": [],
+ "failures": []
 }
