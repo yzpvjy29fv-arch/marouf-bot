@@ -48,46 +48,7 @@
    "job": true,
    "text": "الوظائف في بن معروف | انضم إلى فريقنا\nSkip to navigation\nSkip to main content\nوظيفتك تبدأ هنا\nاكتشف الفرص للنمو والابتكار والتفوق في بن معروف\nقدّم الآن\nاتخذ الخطوة الأولى نحو مسيرة مهنية مثيرة في معرو",
    "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
-  },
-  {
-   "t": "2026-12-16 16:26:33.461316",
-   "src": "careers",
-   "job": true,
-   "text": "One moment, please...\nLoader\nPlease wait while your request is being verified...",
-   "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
-  },
-  {
-   "t": "2026-12-16 17:16:53.260259",
-   "src": "careers",
-   "job": true,
-   "text": "الوظائف في بن معروف | انضم إلى فريقنا\nSkip to navigation\nSkip to main content\nوظيفتك تبدأ هنا\nاكتشف الفرص للنمو والابتكار والتفوق في بن معروف\nقدّم الآن\nاتخذ الخطوة الأولى نحو مسيرة مهنية مثيرة في معرو",
-   "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
   }
  ],
- "failures": [
-  "2026-12-15 23:40:21.633452 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 00:55:53.005698 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 01:59:04.122506 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 03:05:41.467933 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 04:36:44.716822 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 05:30:16.266917 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 06:28:34.008627 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 07:09:38.412504 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 08:06:08.549533 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 09:00:40.872084 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 10:29:08.758485 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 11:20:52.074016 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 12:20:52.206709 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 13:16:18.096179 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 14:12:01.938611 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 15:05:27.559724 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 16:26:35.368184 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 17:16:53.963084 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 18:10:46.456828 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 19:00:37.658765 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 20:06:34.557315 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 20:55:18.137938 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 21:25:00.262955 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-16 22:09:38.260517 instagram: Redirected to login page. Use --login or --load-cookies."
- ]
+ "failures": []
 }
