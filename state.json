@@ -85,5 +85,7 @@
    "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
   }
  ],
- "failures": []
+ "failures": [
+  "2026-12-22 23:08:47.644451 instagram: Redirected to login page. Use --login or --load-cookies."
+ ]
 }
