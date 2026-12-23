@@ -9,37 +9,9 @@
   "DgZuILtlQfm"
  ],
  "careers_lines": [
-  "الوظائف في بن معروف | انضم إلى فريقنا",
-  "Skip to navigation",
-  "Skip to main content",
-  "وظيفتك تبدأ هنا",
-  "اكتشف الفرص للنمو والابتكار والتفوق في بن معروف",
-  "قدّم الآن",
-  "اتخذ الخطوة الأولى نحو مسيرة مهنية مثيرة في معروف كافيه.",
-  "قم بملء النموذج ورفع سيرتك الذاتية للانضمام إلى رحلتنا نحو التميز.",
-  "Please enable JavaScript in your browser to complete this form.",
-  "Please enable JavaScript in your browser to complete this form.",
-  "الاسم",
-  "الاول",
-  "الاخير",
-  "رقم الهاتف",
-  "موقع الإقامة",
-  "البريد الالكتروني",
-  "العمر",
-  "الجنس",
-  "انثى",
-  "الحالة الاجتماعية",
-  "أعزب",
-  "متزوج",
-  "غيره",
-  "رفع السيرة الذاتية",
-  "Click or drag a file to this area to upload.",
-  "ارسال",
-  "Product has been added",
-  "item",
-  "in cart",
-  "No products in the cart.",
-  "Explore Food Items"
+  "One moment, please...",
+  "Loader",
+  "Please wait while your request is being verified..."
  ],
  "log": [
   {
@@ -83,6 +55,13 @@
    "job": true,
    "text": "One moment, please...\nLoader\nPlease wait while your request is being verified...",
    "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
+  },
+  {
+   "t": "2026-12-23 11:41:02.298667",
+   "src": "careers",
+   "job": true,
+   "text": "One moment, please...\nLoader\nPlease wait while your request is being verified...",
+   "url": "https://maroufcoffee.com/ar/%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81/"
   }
  ],
  "failures": [
@@ -99,6 +78,7 @@
   "2026-12-23 07:39:09.811003 instagram: Redirected to login page. Use --login or --load-cookies.",
   "2026-12-23 08:37:05.114825 instagram: Redirected to login page. Use --login or --load-cookies.",
   "2026-12-23 09:38:01.180750 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-23 10:52:57.371152 instagram: Redirected to login page. Use --login or --load-cookies."
+  "2026-12-23 10:52:57.371152 instagram: Redirected to login page. Use --login or --load-cookies.",
+  "2026-12-23 11:41:03.108037 instagram: Redirected to login page. Use --login or --load-cookies."
  ]
 }
