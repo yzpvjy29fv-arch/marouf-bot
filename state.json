@@ -88,6 +88,7 @@
  "failures": [
   "2026-12-23 23:02:13.955913 instagram: Redirected to login page. Use --login or --load-cookies.",
   "2026-12-24 00:03:05.435367 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2026-12-24 00:59:59.317549 instagram: Redirected to login page. Use --login or --load-cookies."
+  "2026-12-24 00:59:59.317549 instagram: Redirected to login page. Use --login or --load-cookies.",
+  "2026-12-24 01:33:14.354408 instagram: Redirected to login page. Use --login or --load-cookies."
  ]
 }
