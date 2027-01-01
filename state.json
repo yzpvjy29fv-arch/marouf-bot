@@ -127,6 +127,7 @@
  "failures": [
   "2027-01-01 23:25:08.493357 instagram: Redirected to login page. Use --login or --load-cookies.",
   "2027-01-02 00:00:31.675973 instagram: Redirected to login page. Use --login or --load-cookies.",
-  "2027-01-02 00:56:25.018867 instagram: Redirected to login page. Use --login or --load-cookies."
+  "2027-01-02 00:56:25.018867 instagram: Redirected to login page. Use --login or --load-cookies.",
+  "2027-01-02 01:25:15.870056 instagram: Redirected to login page. Use --login or --load-cookies."
  ]
 }
